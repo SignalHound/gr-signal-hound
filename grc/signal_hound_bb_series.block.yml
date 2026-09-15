@@ -4,7 +4,7 @@ category: "[Signal Hound]/Source"
 
 templates:
   imports: from gnuradio import signal_hound
-  make: signal_hound.bb_series(${center}, ${reflevel}, ${decimation}, ${bandwidth}, ${purge})
+  make: signal_hound.bb_series(${center}, ${reflevel}, ${decimation}, ${bandwidth}, ${purge}, ${serial})
   callbacks:
     - set_center(${center})
     - set_reflevel(${reflevel})
@@ -33,8 +33,10 @@ parameters:
     label: Purge
     dtype: bool
     default: false
-
-inputs:
+  - id: serial
+    label: Serial Number
+    dtype: int
+    default: -1
 
 outputs:
   - label: out

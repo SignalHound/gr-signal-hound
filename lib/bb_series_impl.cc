@@ -15,9 +15,10 @@ namespace gr {
                                         double reflevel,
                                         int decimation,
                                         double bandwidth,
-                                        bool purge)
+                                        bool purge,
+                                        int serial)
         {
-            return gnuradio::make_block_sptr<bb_series_impl>(center, reflevel, decimation, bandwidth, purge);
+            return gnuradio::make_block_sptr<bb_series_impl>(center, reflevel, decimation, bandwidth, purge, serial);
         }
 
         void ERROR_CHECK(bbStatus status)
@@ -39,7 +40,8 @@ namespace gr {
                                        double reflevel,
                                        int decimation,
                                        double bandwidth,
-                                       bool purge) : 
+                                       bool purge,
+                                       int serial) : 
             gr::sync_block("bb_series",
                            gr::io_signature::make(0, 0, 0),
                            gr::io_signature::make(1 /* min outputs */, 1 /*max outputs */, sizeof(output_type))),
@@ -49,6 +51,7 @@ namespace gr {
             _decimation(decimation),
             _bandwidth(bandwidth),
             _purge(purge),
+            _serial(serial),
             _param_changed(true),
             _buffer(0),
             _len(0) 
@@ -56,11 +59,16 @@ namespace gr {
             std::cout << "\nAPI Version: " << bbGetAPIVersion() << "\n";
 
             // Open device
-            ERROR_CHECK(bbOpenDevice(&_handle));
-
-            uint32_t serial;
-            ERROR_CHECK(bbGetSerialNumber(_handle, &serial));
-            std::cout << "Serial Number: "<< serial << "\n";
+            if (serial == -1) {
+                ERROR_CHECK(bbOpenDevice(&_handle));
+            } else {
+                ERROR_CHECK(bbOpenDeviceBySerialNumber(&_handle, _serial));
+            }
+            
+            uint32_t unsigned_serial;
+            ERROR_CHECK(bbGetSerialNumber(_handle, &unsigned_serial));
+            _serial = (int)unsigned_serial;
+            std::cout << "Serial Number: "<< _serial << "\n";
         }
 
         /*

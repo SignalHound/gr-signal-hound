@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Free Software Foundation, Inc.
+ * Copyright 2026 Free Software Foundation, Inc.
  *
  * This file is part of GNU Radio
  *
@@ -14,7 +14,7 @@
 /* BINDTOOL_GEN_AUTOMATIC(0)                                                       */
 /* BINDTOOL_USE_PYGCCXML(0)                                                        */
 /* BINDTOOL_HEADER_FILE(bb_series.h)                                        */
-/* BINDTOOL_HEADER_FILE_HASH(c3d7c9c719c4e6ff06c3311c86629f42)                     */
+/* BINDTOOL_HEADER_FILE_HASH(cdccd9c31e69acb41ad101abdcb48ab1)                     */
 /***********************************************************************************/
 
 #include <pybind11/complex.h>
@@ -26,54 +26,75 @@ namespace py = pybind11;
 #include <gnuradio/signal_hound/bb_series.h>
 // pydoc.h is automatically generated in the build directory
 #include <bb_series_pydoc.h>
-
+// add some random shit
 void bind_bb_series(py::module& m)
 {
 
-    using bb_series = ::gr::signal_hound::bb_series;
+    using bb_series    = ::gr::signal_hound::bb_series;
 
 
-    py::class_<bb_series,
-               gr::sync_block,
-               gr::block,
-               gr::basic_block,
-               std::shared_ptr<bb_series>>(m, "bb_series", D(bb_series))
+    py::class_<bb_series, gr::sync_block, gr::block, gr::basic_block,
+        std::shared_ptr<bb_series>>(m, "bb_series", D(bb_series))
 
         .def(py::init(&bb_series::make),
-             py::arg("center"),
-             py::arg("reflevel"),
-             py::arg("decimation"),
-             py::arg("bandwidth"),
-             py::arg("purge"),
-             D(bb_series, make))
+           py::arg("center"),
+           py::arg("reflevel"),
+           py::arg("decimation"),
+           py::arg("bandwidth"),
+           py::arg("purge"),
+           py::arg("serial"),
+           D(bb_series,make)
+        )
+        
 
 
-        .def("set_center",
-             &bb_series::set_center,
-             py::arg("center"),
-             D(bb_series, set_center))
 
 
-        .def("set_reflevel",
-             &bb_series::set_reflevel,
-             py::arg("reflevel"),
-             D(bb_series, set_reflevel))
+        
+        .def("set_center",&bb_series::set_center,       
+            py::arg("center"),
+            D(bb_series,set_center)
+        )
 
 
-        .def("set_decimation",
-             &bb_series::set_decimation,
-             py::arg("decimation"),
-             D(bb_series, set_decimation))
+        
+        .def("set_reflevel",&bb_series::set_reflevel,       
+            py::arg("reflevel"),
+            D(bb_series,set_reflevel)
+        )
 
 
-        .def(
-            "set_purge", &bb_series::set_purge, py::arg("purge"), D(bb_series, set_purge))
+        
+        .def("set_decimation",&bb_series::set_decimation,       
+            py::arg("decimation"),
+            D(bb_series,set_decimation)
+        )
 
 
-        .def("set_bandwidth",
-             &bb_series::set_bandwidth,
-             py::arg("bandwidth"),
-             D(bb_series, set_bandwidth))
+        
+        .def("set_purge",&bb_series::set_purge,       
+            py::arg("purge"),
+            D(bb_series,set_purge)
+        )
+
+
+        
+        .def("set_bandwidth",&bb_series::set_bandwidth,       
+            py::arg("bandwidth"),
+            D(bb_series,set_bandwidth)
+        )
 
         ;
+
+
+
+
 }
+
+
+
+
+
+
+
+

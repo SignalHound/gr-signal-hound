@@ -36,7 +36,8 @@ namespace gr {
                        double reflevel, 
                        int decimation, 
                        double bandwidth, 
-                       bool purge);
+                       bool purge,
+                       int serial);
       virtual void set_center(double center) = 0;
       virtual void set_reflevel(double reflevel) = 0;
       virtual void set_decimation(int decimation) = 0;

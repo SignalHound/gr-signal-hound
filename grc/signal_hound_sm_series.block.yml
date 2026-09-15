@@ -66,8 +66,6 @@ parameters:
     dtype: int
     default: 51665
 
-inputs:
-
 outputs:
   - label: out
     domain: stream

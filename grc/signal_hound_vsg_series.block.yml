@@ -39,6 +39,4 @@ inputs:
     domain: stream
     dtype: complex
 
-outputs:
-
 file_format: 1

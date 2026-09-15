@@ -22,6 +22,7 @@ namespace gr {
                 int _decimation;
                 double _bandwidth;
                 bool _purge;
+                int _serial;
 
                 gr::thread::mutex _mutex;
                 bool _param_changed;
@@ -35,7 +36,8 @@ namespace gr {
                                double reflevel,
                                int decimation,
                                double bandwidth,
-                               bool purge);
+                               bool purge,
+                               int serial);
                 ~bb_series_impl(void);
 
                 void set_center(double center);

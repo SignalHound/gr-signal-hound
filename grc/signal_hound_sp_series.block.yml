@@ -44,8 +44,6 @@ parameters:
     dtype: bool
     default: true
 
-inputs:
-
 outputs:
   - label: out
     domain: stream

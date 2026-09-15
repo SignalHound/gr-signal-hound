@@ -9,3 +9,4 @@
 ./include/gnuradio/signal_hound/sm_series.hError occurred while running CASTXML xml file does not exist
 ./include/gnuradio/signal_hound/sm_series.hError occurred while running CASTXML xml file does not exist
 ./include/gnuradio/signal_hound/sm_series.hError occurred while running CASTXML xml file does not exist
+./include/gnuradio/signal_hound/bb_series.hError occurred while running CASTXML xml file does not exist

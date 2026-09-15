@@ -1,5 +1,5 @@
 /*
- * Copyright 2025 Free Software Foundation, Inc.
+ * Copyright 2026 Free Software Foundation, Inc.
  *
  * This file is part of GNU Radio
  *
@@ -15,28 +15,31 @@
  */
 
 
-static const char* __doc_gr_signal_hound_bb_series = R"doc()doc";
+
+ static const char *__doc_gr_signal_hound_bb_series = R"doc()doc";
 
 
-static const char* __doc_gr_signal_hound_bb_series_bb_series_0 = R"doc()doc";
+ static const char *__doc_gr_signal_hound_bb_series_bb_series_0 = R"doc()doc";
 
 
-static const char* __doc_gr_signal_hound_bb_series_bb_series_1 = R"doc()doc";
+ static const char *__doc_gr_signal_hound_bb_series_bb_series_1 = R"doc()doc";
 
 
-static const char* __doc_gr_signal_hound_bb_series_make = R"doc()doc";
+ static const char *__doc_gr_signal_hound_bb_series_make = R"doc()doc";
 
 
-static const char* __doc_gr_signal_hound_bb_series_set_center = R"doc()doc";
+ static const char *__doc_gr_signal_hound_bb_series_set_center = R"doc()doc";
 
 
-static const char* __doc_gr_signal_hound_bb_series_set_reflevel = R"doc()doc";
+ static const char *__doc_gr_signal_hound_bb_series_set_reflevel = R"doc()doc";
 
 
-static const char* __doc_gr_signal_hound_bb_series_set_decimation = R"doc()doc";
+ static const char *__doc_gr_signal_hound_bb_series_set_decimation = R"doc()doc";
 
 
-static const char* __doc_gr_signal_hound_bb_series_set_purge = R"doc()doc";
+ static const char *__doc_gr_signal_hound_bb_series_set_purge = R"doc()doc";
 
 
-static const char* __doc_gr_signal_hound_bb_series_set_bandwidth = R"doc()doc";
+ static const char *__doc_gr_signal_hound_bb_series_set_bandwidth = R"doc()doc";
+
+  
