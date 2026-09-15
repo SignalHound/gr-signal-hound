@@ -1,12 +1,9 @@
-<p align="center">
-<img src="https://github.com/SignalHound/gr-bb60/blob/master/docs/SH-GR.jpg" width="75%" />
-</p>
-
 # A [GNU Radio](https://github.com/pothosware/SoapySDR/wiki) OOT module for [Signal Hound Devices](https://signalhound.com/products/)
 ## System Requirements
 
 - 64-bit Linux operating system
     - Tested on DragonOS Noble 6.14.0-27-generic
+    - Also Tested on Ubuntu 24.04
 - Native USB 3.0 support
 ## Dependancies
 
